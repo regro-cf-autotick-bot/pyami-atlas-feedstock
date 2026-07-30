@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.1.4"
+  version: "5.1.10"
   python_min: "3.10"
 
 package:
@@ -9,8 +9,8 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/pyami-atlas/pyAMI_atlas-${{ version }}.tar.gz
-  sha256: 073c7b570cfea5bdd9a6e2cd00f8b9948080698a649c65226bcd116049e1e020
+  url: https://pypi.org/packages/source/p/pyami-atlas/pyami_atlas-${{ version }}.tar.gz
+  sha256: 2c84630f74f71496b7fb872fb63458ee0ca8f4b23c4fadda79359695597b17c9
   patches:
     - patches/0001-move-ami_atlas-to-cli.py-inside-package.patch
     - patches/0002-drop-ami_atlas_post_install-usage.patch
